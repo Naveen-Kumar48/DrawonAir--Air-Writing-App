@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DrawonAir - Air Writing</title>
+    <link rel="stylesheet" href="/style.css">
+    
+    <!-- Load MediaPipe dependencies via CDN for stable ESM usage -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>DrawonAir</h1>
+        <div class="video-container" id="vid-container">
+            <video id="webcam" autoplay playsinline></video>
+            <canvas id="output_canvas"></canvas>
+            
+            <!-- Controls moved inside video-container to overlay at the top -->
+            <div class="controls">
+                <div id="mode-badge">Status: Initializing...</div>
+                <div class="toolbar">
+                    <button id="clear-btn">Clear Canvas</button>
+                    <div class="color-picker">
+                        <div class="color-swatch active" data-color="white" style="background: white;"></div>
+                        <div class="color-swatch" data-color="#ff4757" style="background: #ff4757;"></div>
+                        <div class="color-swatch" data-color="#2ed573" style="background: #2ed573;"></div>
+                        <div class="color-swatch" data-color="#1e90ff" style="background: #1e90ff;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

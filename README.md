@@ -1,61 +1,84 @@
-# DrawonAir - Air Writing App ✋✨
+# DrawonAir
 
-DrawonAir is an interactive web application that lets you sketch and write in the air using just your webcam and hand gestures. Powered by **MediaPipe Hands**, this app tracks your hand movements in real-time, allowing for a magical, touch-free drawing experience right from your browser.
+## Overview
 
-## 🚀 Features
+DrawonAir is a web-based application that enables gesture-based drawing and sketch recognition using computer vision. The application leverages MediaPipe Hands technology to track hand movements in real-time, providing a touchless interface for digital canvas interaction through a standard webcam.
 
-* **Pinch-to-Draw Mechanism:** Highly precise drawing activated by pinching your index finger and thumb together.
-* **Hover State:** Separate your fingers to move the digital cursor without leaving a trail.
-* **Open Palm to Clear:** Magical gesture detection! Simply raise an open palm (all four fingers up) to instantly clear the canvas with a burst of confetti.
-* **Color Selection:** Choose from multiple brush colors via the sleek, floating navigation bar.
-* **Modern UI:** Features a frosted-glass (glassmorphism) toolbar floating directly over the responsive, mirrored HD webcam feed.
-* **Visual Feedback:** Dynamic cursors and real-time status badges let you know exactly what the AI is seeing.
+## Features
 
-## 🛠️ Tech Stack
+- **Gesture Recognition:** Pinch gesture detection for drawing activation
+- **Cursor State Management:** Separate finger states for hover and draw modes
+- **Canvas Control:** Open palm recognition for canvas clearing
+- **Color Palette:** Multiple brush color options via floating navigation interface
+- **Responsive Design:** Glassmorphism-based UI with integrated webcam feed
+- **Real-time Feedback:** Status indicators and visual cursor representation
 
-* **Frontend:** HTML5, CSS3, Vanilla JavaScript (ESM)
-* **Computer Vision / AI:** Google MediaPipe Hands
-* **Build Tool:** Vite (for lightning-fast Hot Module Replacement and optimized building)
-* **Extras:** `canvas-confetti` for delightfully fun interactions
+## Technology Stack
 
-## 💻 Getting Started
+- **Frontend:** HTML5, CSS3, JavaScript (ECMAScript Modules)
+- **Computer Vision:** Google MediaPipe Hands
+- **Build Tool:** Vite
+- **Dependencies:** canvas-confetti library
 
-Follow these instructions to run the project on your local machine.
+## System Requirements
 
-### Prerequisites
-* [Node.js](https://nodejs.org/) installed (v16+ recommended).
-* A working webcam.
-* A modern web browser (Google Chrome or Microsoft Edge recommended for best MediaPipe performance).
+- Node.js 16.0 or higher
+- Webcam with minimum 720p resolution
+- Modern web browser (Chrome 90+ or Edge 90+ recommended)
+- Stable internet connection for initial model loading
 
-### Installation
+## Installation
 
-1. **Navigate to the project folder** in your terminal:
+1. Clone or download the project repository
+2. Navigate to the project directory:
    ```bash
    cd DrawonAir
    ```
-
-2. **Install the dependencies:**
+3. Install project dependencies:
    ```bash
    npm install
    ```
-
-3. **Start the development server:**
+4. Start the development server:
    ```bash
    npm run dev
    ```
+5. Open the provided local URL in your web browser (typically `http://localhost:5173/`)
 
-4. **Open in Browser:** 
-   Click the `http://localhost:5173/` (or similar) link provided in your terminal.
+## Usage
 
-## 🎮 How to Use
+### Initial Setup
 
-1. **Allow Camera Access:** When the browser prompts you, click "Allow" so the AI can see your hand.
-2. **Wait for Initialization:** The top floating badge will read "Loading AI Models..." and then switch to **"🖐️ SHOW HAND TO START"**.
-3. **Bring Your Hand into View:**
-   * **To Hover:** Keep your hand open. The cursor is a hollow white ring.
-   * **To Draw:** Pinch your **Index Finger** and **Thumb** together. The badge will change to **"✍️ DRAWING"** and paint will appear.
-   * **To Change Color:** Click any of the color circles in the floating navbar at the top.
-   * **To Clear Canvas:** Either click the "Clear Canvas" button OR simply hold your hand completely open (Open Palm gesture) for a moment.
+1. Grant camera permissions when prompted by the browser
+2. Await model initialization (indicated by status badge)
+3. Position hand within camera frame
 
-## 📝 License
-This project is open-source and available under the ISC License.
+### Interaction Modes
+
+| Gesture | Action | Result |
+|---------|--------|--------|
+| Open Hand | Hover | Cursor repositioning without mark |
+| Pinched Fingers (Index + Thumb) | Draw | Canvas marking with active color |
+| Full Open Palm | Clear | Canvas reset with visual feedback |
+| Color Selection | Click | Active color change |
+
+## Project Structure
+
+```
+DrawonAir/
+├── index.html
+├── main.js
+├── style.css
+├── package.json
+└── README.md
+```
+
+## Browser Compatibility
+
+Tested and optimized for:
+- Google Chrome 90+
+- Microsoft Edge 90+
+- Safari 14+
+
+## License
+
+ISC License

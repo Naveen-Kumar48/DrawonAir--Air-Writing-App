@@ -79,6 +79,10 @@ Tested and optimized for:
 - Microsoft Edge 90+
 - Safari 14+
 
+## Developer
+
+**Naveen Kumar** - Full-stack development, computer vision integration, and UI/UX design
+
 ## License
 
 ISC License
